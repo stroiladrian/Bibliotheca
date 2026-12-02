@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T10:06:09.987Z",
+ "generatedAt": "2026-12-02T09:58:34.442Z",
  "categories": [
   {
    "key": "basme",
@@ -34,7 +34,8 @@
   "lv14017",
   "ro-tinerete-fara-batranete",
   "ro-d-l-goe",
-  "lv14235"
+  "lv14235",
+  "ro-povestea-lui-harap-alb"
  ],
  "books": [
   {
@@ -650,6 +651,28 @@
    "kbps": 48
   },
   {
+   "id": "ro-povestea-lui-harap-alb",
+   "title": "Povestea lui Harap-Alb",
+   "author": "Ion Creangă",
+   "authorYears": "1837–1889",
+   "year": 1877,
+   "lang": "ro",
+   "narration": "ai",
+   "narrator": "Voce AI „Algieba” (Google Gemini)",
+   "seconds": 5802,
+   "chapters": 1,
+   "cover": "/covers/ro-povestea-lui-harap-alb.jpg",
+   "palette": [
+    "#3B2D5E",
+    "#ECE6FA"
+   ],
+   "cats": [
+    "basme"
+   ],
+   "blurb": "Fiul cel mic al craiului pleacă să moștenească tronul unchiului său, dar e păcălit de Spân și devine sluga lui. Cel mai cunoscut basm cult românesc.",
+   "kbps": 48
+  },
+  {
    "id": "lv14017",
    "title": "Poezii",
    "author": "Mihai Eminescu",
@@ -702,22 +725,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "ro-povestea-lui-harap-alb",
-   "title": "Povestea lui Harap-Alb",
-   "author": "Ion Creangă",
-   "authorYears": "1837–1889",
-   "year": 1877,
-   "cats": [
-    "basme"
-   ],
-   "blurb": "Fiul cel mic al craiului pleacă să moștenească tronul unchiului său, dar e păcălit de Spân și devine sluga lui. Cel mai cunoscut basm cult românesc.",
-   "palette": [
-    "#3B2D5E",
-    "#ECE6FA"
-   ],
-   "cover": "/covers/ro-povestea-lui-harap-alb.jpg"
-  },
   {
    "id": "ro-budulea-taichii",
    "title": "Budulea Taichii",

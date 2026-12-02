@@ -1,0 +1,18 @@
+{
+  "slug": "povestea-lui-harap-alb",
+  "engine": "gemini",
+  "voice": "Algieba",
+  "narrator": "Voce AI „Algieba” (Google Gemini)",
+  "bitrate": 48,
+  "source": "https://ro.wikisource.org/wiki/Povestea_lui_Harap-Alb",
+  "generatedAt": "2026-12-02T09:52:04+00:00",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Povestea lui Harap-Alb",
+      "file": "01.mp3",
+      "seconds": 5802.0,
+      "bytes": 34812576
+    }
+  ]
+}
