@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T14:20:30.515Z",
+ "generatedAt": "2026-12-06T14:28:39.069Z",
  "categories": [
   {
    "key": "basme",
@@ -673,6 +673,28 @@
    "kbps": 48
   },
   {
+   "id": "ro-budulea-taichii",
+   "title": "Budulea Taichii",
+   "author": "Ioan Slavici",
+   "authorYears": "1848–1925",
+   "year": 1880,
+   "lang": "ro",
+   "narration": "ai",
+   "narrator": "Voce AI „Algieba” (Google Gemini)",
+   "seconds": 5603,
+   "chapters": 8,
+   "cover": "/covers/ro-budulea-taichii.jpg",
+   "palette": [
+    "#4A5A27",
+    "#F0F2DE"
+   ],
+   "cats": [
+    "nuvele"
+   ],
+   "blurb": "Fiul cimpoierului din sat, Huțu, ajunge prin muncă și încăpățânare om învățat, spre mândria tatălui său.",
+   "kbps": 48
+  },
+  {
    "id": "lv14017",
    "title": "Poezii",
    "author": "Mihai Eminescu",
@@ -725,22 +747,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "ro-budulea-taichii",
-   "title": "Budulea Taichii",
-   "author": "Ioan Slavici",
-   "authorYears": "1848–1925",
-   "year": 1880,
-   "cats": [
-    "nuvele"
-   ],
-   "blurb": "Fiul cimpoierului din sat, Huțu, ajunge prin muncă și încăpățânare om învățat, spre mândria tatălui său.",
-   "palette": [
-    "#4A5A27",
-    "#F0F2DE"
-   ],
-   "cover": "/covers/ro-budulea-taichii.jpg"
-  },
   {
    "id": "ro-amintiri-din-copilarie",
    "title": "Amintiri din copilărie",
