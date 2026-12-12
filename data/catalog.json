@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:42:52.738Z",
+ "generatedAt": "2026-12-12T08:38:08.407Z",
  "categories": [
   {
    "key": "basme",
@@ -35,7 +35,8 @@
   "ro-tinerete-fara-batranete",
   "ro-d-l-goe",
   "lv14235",
-  "ro-povestea-lui-harap-alb"
+  "ro-povestea-lui-harap-alb",
+  "ro-amintiri-din-copilarie"
  ],
  "books": [
   {
@@ -695,6 +696,28 @@
    "kbps": 48
   },
   {
+   "id": "ro-amintiri-din-copilarie",
+   "title": "Amintiri din copilărie",
+   "author": "Ion Creangă",
+   "authorYears": "1837–1889",
+   "year": 1892,
+   "lang": "ro",
+   "narration": "ai",
+   "narrator": "Voce AI „Algieba” (Google Gemini)",
+   "seconds": 8219,
+   "chapters": 4,
+   "cover": "/covers/ro-amintiri-din-copilarie.jpg",
+   "palette": [
+    "#1F3B73",
+    "#E6EDFA"
+   ],
+   "cats": [
+    "romane"
+   ],
+   "blurb": "Copilăria lui Nică din Humulești: scăldatul de la Ozana, cireșele mătușii Mărioara, pupăza din tei și plecarea de acasă la școală.",
+   "kbps": 48
+  },
+  {
    "id": "lv14017",
    "title": "Poezii",
    "author": "Mihai Eminescu",
@@ -747,22 +770,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "ro-amintiri-din-copilarie",
-   "title": "Amintiri din copilărie",
-   "author": "Ion Creangă",
-   "authorYears": "1837–1889",
-   "year": 1892,
-   "cats": [
-    "romane"
-   ],
-   "blurb": "Copilăria lui Nică din Humulești: scăldatul de la Ozana, cireșele mătușii Mărioara, pupăza din tei și plecarea de acasă la școală.",
-   "palette": [
-    "#1F3B73",
-    "#E6EDFA"
-   ],
-   "cover": "/covers/ro-amintiri-din-copilarie.jpg"
-  },
   {
    "id": "ro-moara-cu-noroc",
    "title": "Moara cu noroc",

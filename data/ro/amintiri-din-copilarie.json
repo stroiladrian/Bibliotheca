@@ -1,0 +1,39 @@
+{
+  "slug": "amintiri-din-copilarie",
+  "engine": "gemini",
+  "voice": "Algieba",
+  "narrator": "Voce AI „Algieba” (Google Gemini)",
+  "bitrate": 48,
+  "source": "https://ro.wikisource.org/wiki/Amintiri_din_copil%C4%83rie",
+  "generatedAt": "2026-12-12T08:33:40+00:00",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Capitolul I",
+      "file": "01.mp3",
+      "seconds": 2079.0,
+      "bytes": 12474432
+    },
+    {
+      "n": 2,
+      "title": "Capitolul II",
+      "file": "02.mp3",
+      "seconds": 2472.6,
+      "bytes": 14836176
+    },
+    {
+      "n": 3,
+      "title": "Capitolul III",
+      "file": "03.mp3",
+      "seconds": 2782.3,
+      "bytes": 16694352
+    },
+    {
+      "n": 4,
+      "title": "Capitolul IV",
+      "file": "04.mp3",
+      "seconds": 885.3,
+      "bytes": 5312304
+    }
+  ]
+}
