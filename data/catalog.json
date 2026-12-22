@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:42:55.349Z",
+ "generatedAt": "2026-12-22T08:44:49.659Z",
  "categories": [
   {
    "key": "basme",
@@ -36,7 +36,8 @@
   "ro-d-l-goe",
   "lv14235",
   "ro-povestea-lui-harap-alb",
-  "ro-amintiri-din-copilarie"
+  "ro-amintiri-din-copilarie",
+  "ro-moara-cu-noroc"
  ],
  "books": [
   {
@@ -718,6 +719,28 @@
    "kbps": 48
   },
   {
+   "id": "ro-moara-cu-noroc",
+   "title": "Moara cu noroc",
+   "author": "Ioan Slavici",
+   "authorYears": "1848–1925",
+   "year": 1881,
+   "lang": "ro",
+   "narration": "ai",
+   "narrator": "Voce AI „Algieba” (Google Gemini)",
+   "seconds": 12008,
+   "chapters": 17,
+   "cover": "/covers/ro-moara-cu-noroc.jpg",
+   "palette": [
+    "#6E1A26",
+    "#F6E3D3"
+   ],
+   "cats": [
+    "nuvele"
+   ],
+   "blurb": "Cizmarul Ghiță ia în arendă un han izolat, la o răscruce de drumuri, și cade sub influența lui Lică Sămădăul. O nuvelă despre lăcomie și frică.",
+   "kbps": 48
+  },
+  {
    "id": "lv14017",
    "title": "Poezii",
    "author": "Mihai Eminescu",
@@ -770,22 +793,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "ro-moara-cu-noroc",
-   "title": "Moara cu noroc",
-   "author": "Ioan Slavici",
-   "authorYears": "1848–1925",
-   "year": 1881,
-   "cats": [
-    "nuvele"
-   ],
-   "blurb": "Cizmarul Ghiță ia în arendă un han izolat, la o răscruce de drumuri, și cade sub influența lui Lică Sămădăul. O nuvelă despre lăcomie și frică.",
-   "palette": [
-    "#6E1A26",
-    "#F6E3D3"
-   ],
-   "cover": "/covers/ro-moara-cu-noroc.jpg"
-  },
   {
    "id": "ro-padureanca",
    "title": "Pădureanca",
