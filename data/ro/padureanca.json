@@ -1,0 +1,165 @@
+{
+  "slug": "padureanca",
+  "engine": "gemini",
+  "voice": "Gacrux",
+  "narrator": "Voce AI „Gacrux” (Google Gemini)",
+  "bitrate": 48,
+  "source": "https://ro.wikisource.org/wiki/P%C4%83dureanca",
+  "generatedAt": "2026-12-30T08:43:04+00:00",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Capitolul I",
+      "file": "01.mp3",
+      "seconds": 471.9,
+      "bytes": 2831904
+    },
+    {
+      "n": 2,
+      "title": "Capitolul II",
+      "file": "02.mp3",
+      "seconds": 575.5,
+      "bytes": 3453552
+    },
+    {
+      "n": 3,
+      "title": "Capitolul III",
+      "file": "03.mp3",
+      "seconds": 434.8,
+      "bytes": 2609424
+    },
+    {
+      "n": 4,
+      "title": "Capitolul IV",
+      "file": "04.mp3",
+      "seconds": 685.5,
+      "bytes": 4113216
+    },
+    {
+      "n": 5,
+      "title": "Capitolul V",
+      "file": "05.mp3",
+      "seconds": 1097.1,
+      "bytes": 6582960
+    },
+    {
+      "n": 6,
+      "title": "Capitolul VI",
+      "file": "06.mp3",
+      "seconds": 1210.5,
+      "bytes": 7263360
+    },
+    {
+      "n": 7,
+      "title": "Capitolul VII",
+      "file": "07.mp3",
+      "seconds": 941.5,
+      "bytes": 5649696
+    },
+    {
+      "n": 8,
+      "title": "Capitolul VIII",
+      "file": "08.mp3",
+      "seconds": 424.7,
+      "bytes": 2548800
+    },
+    {
+      "n": 9,
+      "title": "Capitolul IX",
+      "file": "09.mp3",
+      "seconds": 375.9,
+      "bytes": 2255904
+    },
+    {
+      "n": 10,
+      "title": "Capitolul X",
+      "file": "10.mp3",
+      "seconds": 282.0,
+      "bytes": 1692144
+    },
+    {
+      "n": 11,
+      "title": "Capitolul XI",
+      "file": "11.mp3",
+      "seconds": 673.4,
+      "bytes": 4040784
+    },
+    {
+      "n": 12,
+      "title": "Capitolul XII",
+      "file": "12.mp3",
+      "seconds": 364.4,
+      "bytes": 2186784
+    },
+    {
+      "n": 13,
+      "title": "Capitolul XIII",
+      "file": "13.mp3",
+      "seconds": 476.2,
+      "bytes": 2857536
+    },
+    {
+      "n": 14,
+      "title": "Capitolul XIV",
+      "file": "14.mp3",
+      "seconds": 267.9,
+      "bytes": 1607904
+    },
+    {
+      "n": 15,
+      "title": "Capitolul XV",
+      "file": "15.mp3",
+      "seconds": 515.0,
+      "bytes": 3090672
+    },
+    {
+      "n": 16,
+      "title": "Capitolul XVI",
+      "file": "16.mp3",
+      "seconds": 415.7,
+      "bytes": 2494224
+    },
+    {
+      "n": 17,
+      "title": "Capitolul XVII",
+      "file": "17.mp3",
+      "seconds": 807.4,
+      "bytes": 4845024
+    },
+    {
+      "n": 18,
+      "title": "Capitolul XVIII",
+      "file": "18.mp3",
+      "seconds": 776.1,
+      "bytes": 4657104
+    },
+    {
+      "n": 19,
+      "title": "Capitolul XIX",
+      "file": "19.mp3",
+      "seconds": 367.0,
+      "bytes": 2202192
+    },
+    {
+      "n": 20,
+      "title": "Capitolul XX",
+      "file": "20.mp3",
+      "seconds": 525.6,
+      "bytes": 3154176
+    },
+    {
+      "n": 21,
+      "title": "Capitolul XXI",
+      "file": "21.mp3",
+      "seconds": 727.6,
+      "bytes": 4365936
+    },
+    {
+      "n": 22,
+      "title": "Capitolul XXII",
+      "file": "22.mp3",
+      "seconds": 423.8,
+      "bytes": 2543184
+    }
+  ]
+}

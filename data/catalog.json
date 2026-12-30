@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:44:09.541Z",
+ "generatedAt": "2026-12-30T08:49:05.710Z",
  "categories": [
   {
    "key": "basme",
@@ -741,6 +741,28 @@
    "kbps": 48
   },
   {
+   "id": "ro-padureanca",
+   "title": "Pădureanca",
+   "author": "Ioan Slavici",
+   "authorYears": "1848–1925",
+   "year": 1884,
+   "lang": "ro",
+   "narration": "ai",
+   "narrator": "Voce AI „Gacrux” (Google Gemini)",
+   "seconds": 12839,
+   "chapters": 22,
+   "cover": "/covers/ro-padureanca.jpg",
+   "palette": [
+    "#5A3A22",
+    "#F5E6D3"
+   ],
+   "cats": [
+    "nuvele"
+   ],
+   "blurb": "Iorgovan, fiu de chiabur, se îndrăgostește de Simina, o fată săracă venită din pădure la secerat. O poveste de iubire cu final tragic.",
+   "kbps": 48
+  },
+  {
    "id": "lv14017",
    "title": "Poezii",
    "author": "Mihai Eminescu",
@@ -793,22 +815,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "ro-padureanca",
-   "title": "Pădureanca",
-   "author": "Ioan Slavici",
-   "authorYears": "1848–1925",
-   "year": 1884,
-   "cats": [
-    "nuvele"
-   ],
-   "blurb": "Iorgovan, fiu de chiabur, se îndrăgostește de Simina, o fată săracă venită din pădure la secerat. O poveste de iubire cu final tragic.",
-   "palette": [
-    "#5A3A22",
-    "#F5E6D3"
-   ],
-   "cover": "/covers/ro-padureanca.jpg"
-  },
   {
    "id": "ro-viata-la-tara",
    "title": "Viața la țară",
